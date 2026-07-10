@@ -254,13 +254,13 @@ export default function Portfolio() {
             </div>
             <div className="shot-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 20, marginTop: 28 }}>
               {[
-                { src: quickmenuAdmin, badge: "설정 화면 (편집모드)", caption: "사용자가 직접 아이콘·링크를 등록 — PC/모바일 개별 설정, 유형·사이즈·간격까지 세부 조정" },
+                { src: quickmenuAdmin, badge: "설정 화면 (편집모드)", caption: "사용자가 직접 아이콘·링크를 등록 —\nPC/모바일 개별 설정, 유형·사이즈·간격까지 세부 조정" },
                 { src: quickmenuLive, badge: "적용 화면 (사용자 사이트)", caption: "실제 사이트에 노출된 퀵메뉴 — 별도 개발 작업 없이 적용" },
               ].map((item, i) => (
                 <figure key={i} style={{ margin: 0 }}>
                   <span style={{ display: "inline-block", fontSize: 11, fontWeight: 700, color: "#1E1E28", backgroundColor: "#F5C200", borderRadius: 20, padding: "4px 14px", marginBottom: 10 }}>{item.badge}</span>
                   <img src={item.src} alt={item.badge} style={{ width: "100%", borderRadius: 10, border: "1px solid rgba(255,255,255,0.12)", display: "block" }} />
-                  <figcaption style={{ fontSize: 12, color: "#888888", lineHeight: 1.6, marginTop: 8 }}>{item.caption}</figcaption>
+                  <figcaption style={{ fontSize: 12, color: "#888888", lineHeight: 1.6, marginTop: 8, whiteSpace: "pre-line" }}>{item.caption}</figcaption>
                 </figure>
               ))}
             </div>
@@ -331,7 +331,7 @@ export default function Portfolio() {
                 <figure key={i} style={{ margin: 0 }}>
                   <span style={{ display: "inline-block", fontSize: 11, fontWeight: 700, color: "#1E1E28", backgroundColor: "#F5C200", borderRadius: 20, padding: "4px 14px", marginBottom: 10 }}>{item.badge}</span>
                   <img src={item.src} alt={item.badge} style={{ width: "100%", borderRadius: 10, border: "1px solid rgba(255,255,255,0.12)", display: "block" }} />
-                  <figcaption style={{ fontSize: 12, color: "#888888", lineHeight: 1.6, marginTop: 8 }}>{item.caption}</figcaption>
+                  <figcaption style={{ fontSize: 12, color: "#888888", lineHeight: 1.6, marginTop: 8, whiteSpace: "pre-line" }}>{item.caption}</figcaption>
                 </figure>
               ))}
             </div>
