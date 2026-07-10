@@ -1,5 +1,9 @@
 import { useState, useEffect } from "react";
 import { Mail, Github } from "lucide-react";
+import quickmenuAdmin from "@/assets/quickmenu-admin.jpg";
+import quickmenuLive from "@/assets/quickmenu-live.jpg";
+import domainHub from "@/assets/domain-hub.png";
+import prdSite from "@/assets/prd-site.png";
 
 export default function Portfolio() {
   const [activeSection, setActiveSection] = useState("home");
@@ -76,7 +80,7 @@ export default function Portfolio() {
       {/* Hero */}
       <section id="home" style={{ minHeight: "100vh", display: "flex", alignItems: "center", justifyContent: "center", padding: "80px 24px 40px", textAlign: "center" }}>
         <div style={{ maxWidth: 720 }}>
-          <p style={{ fontSize: 13, letterSpacing: 3, color: "#F5C200", marginBottom: 20, textTransform: "uppercase", fontWeight: 600 }}>Product Manager</p>
+          <p style={{ fontSize: 13, letterSpacing: 3, color: "#F5C200", marginBottom: 20, textTransform: "uppercase", fontWeight: 600 }}>Web Developer & Product Planner</p>
           <h1 style={{ fontSize: "clamp(40px, 8vw, 76px)", fontWeight: 900, lineHeight: 1.1, marginBottom: 28, color: "#FFFFFF", letterSpacing: "-2px" }}>
             <span style={{ color: "#F5C200" }}>개발자</span>에서<br />PM으로 성장 중
           </h1>
@@ -103,26 +107,34 @@ export default function Portfolio() {
         <div style={{ maxWidth: 900, margin: "0 auto" }}>
           <p style={{ fontSize: 12, letterSpacing: 3, color: "#F5C200", marginBottom: 12, textTransform: "uppercase", fontWeight: 600 }}>About Me</p>
           <h2 style={{ fontSize: "clamp(28px, 5vw, 44px)", fontWeight: 800, marginBottom: 48, color: "#FFFFFF" }}>저를 소개합니다</h2>
-          <div className="about-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 24 }}>
+          <div className="about-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1.4fr 1fr", gap: 24 }}>
+            <div style={{ backgroundColor: "#1E1E28", borderRadius: 16, padding: 28, border: "1px solid rgba(255,255,255,0.07)" }}>
+              <p style={{ fontSize: 11, letterSpacing: 2, color: "#F5C200", marginBottom: 12, textTransform: "uppercase" }}>학력</p>
+              {["한신대 컴퓨터 공학부 졸업"].map((item, i) => (
+                <div key={i} style={{ display: "flex", alignItems: "flex-start", gap: 10, marginBottom: 12 }}>
+                  <span style={{ color: "#F5C200", fontSize: 16 }}>✓</span>
+                  <span style={{ fontSize: 14, color: "#DDDDDD", lineHeight: 1.6 }}>{item}</span>
+                </div>
+              ))}
+            </div>
             <div style={{ backgroundColor: "#1E1E28", borderRadius: 16, padding: 28, border: "1px solid rgba(255,255,255,0.07)" }}>
               <p style={{ fontSize: 11, letterSpacing: 2, color: "#F5C200", marginBottom: 12, textTransform: "uppercase" }}>경력사항</p>
               {[
-                { text: "한신대 컴퓨터 공학부 졸업" },
-                { text: "(주) 에이엠아이시스템즈" },
-                { text: "(주) 크리에이터링크" },
+                "(주) 에이엠아이시스템즈 · 웹디자이너 (2015–2017)",
+                "(주) 크리에이터링크 · 웹개발/기획 (2017–현재)",
               ].map((item, i) => (
-                <div key={i} style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }}>
+                <div key={i} style={{ display: "flex", alignItems: "flex-start", gap: 10, marginBottom: 12 }}>
                   <span style={{ color: "#F5C200", fontSize: 16 }}>✓</span>
-                  <span style={{ fontSize: 14, color: "#DDDDDD" }}>{item.text}</span>
+                  <span style={{ fontSize: 14, color: "#DDDDDD", lineHeight: 1.6 }}>{item}</span>
                 </div>
               ))}
             </div>
             <div style={{ backgroundColor: "#1E1E28", borderRadius: 16, padding: 28, border: "1px solid rgba(255,255,255,0.07)" }}>
               <p style={{ fontSize: 11, letterSpacing: 2, color: "#F5C200", marginBottom: 12, textTransform: "uppercase" }}>자격사항</p>
               {["정보처리기사", "SQL 개발자 (SQLD)"].map((item, i) => (
-                <div key={i} style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }}>
+                <div key={i} style={{ display: "flex", alignItems: "flex-start", gap: 10, marginBottom: 12 }}>
                   <span style={{ color: "#F5C200", fontSize: 16 }}>✓</span>
-                  <span style={{ fontSize: 14, color: "#DDDDDD" }}>{item}</span>
+                  <span style={{ fontSize: 14, color: "#DDDDDD", lineHeight: 1.6 }}>{item}</span>
                 </div>
               ))}
             </div>
@@ -188,7 +200,7 @@ export default function Portfolio() {
             <p style={{ fontSize: 13, color: "#F5C200", marginBottom: 20, fontWeight: 600, letterSpacing: 1, textTransform: "uppercase" }}>PM 역량 (Product)</p>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 16 }}>
               {[
-                { title: "정책 설계", desc: "요금제 5단계 × 설정 상태별 기능 접근 매트릭스 설계 경험" },
+                { title: "정책 설계", desc: "요금제·설정 조합별 기능 접근 정책을 매트릭스로 설계" },
                 { title: "직군 간 조율", desc: "디자이너·테스터·개발 사이에서 일정과 디데이 관리" },
                 { title: "CS 기반 우선순위", desc: '"이 기능이 문의를 줄이는가"를 기준으로 한 의사결정' },
               ].map((item, i) => (
@@ -240,6 +252,18 @@ export default function Portfolio() {
                 </div>
               ))}
             </div>
+            <div className="shot-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 20, marginTop: 28 }}>
+              {[
+                { src: quickmenuAdmin, badge: "설정 화면 (편집모드)", caption: "사용자가 직접 아이콘·링크를 등록 — PC/모바일 개별 설정, 유형·사이즈·간격까지 세부 조정" },
+                { src: quickmenuLive, badge: "적용 화면 (사용자 사이트)", caption: "실제 사이트에 노출된 퀵메뉴 — 별도 개발 작업 없이 적용" },
+              ].map((item, i) => (
+                <figure key={i} style={{ margin: 0 }}>
+                  <span style={{ display: "inline-block", fontSize: 11, fontWeight: 700, color: "#1E1E28", backgroundColor: "#F5C200", borderRadius: 20, padding: "4px 14px", marginBottom: 10 }}>{item.badge}</span>
+                  <img src={item.src} alt={item.badge} style={{ width: "100%", borderRadius: 10, border: "1px solid rgba(255,255,255,0.12)", display: "block" }} />
+                  <figcaption style={{ fontSize: 12, color: "#888888", lineHeight: 1.6, marginTop: 8 }}>{item.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
           </div>
 
           {/* Project 02 */}
@@ -269,12 +293,46 @@ export default function Portfolio() {
                 "구매/연결/관리 3가지 목적별 CTA 우선순위 설계",
                 "도메인 전문 업체와 웹빌더 동종업체를 구분해 가격을 비교 분석하고, 확장자별 권장 판매가 정책 수립",
                 "v1 초안 → v3 최신까지 버전 관리하며 PRD 고도화",
-                "ChatGPT로 기획안 구체화 → Codex로 직접 인터랙티브 PRD 구현",
+                "ChatGPT로 구성안 작성 → Figma Make로 인터랙티브 문서 구현 → GitHub Pages 배포",
               ].map((text, i) => (
                 <div key={i} style={{ display: "flex", gap: 8, alignItems: "flex-start", marginBottom: 8 }}>
                   <span style={{ color: "#F5C200", marginTop: 2 }}>✓</span>
                   <p style={{ fontSize: 14, color: "#FFFFFF", lineHeight: 1.6 }}>{text}</p>
                 </div>
+              ))}
+            </div>
+            <div style={{ marginTop: 28 }}>
+              <p style={{ fontSize: 13, fontWeight: 700, color: "#AAAAAA", marginBottom: 14 }}>AI 활용 기획 프로세스</p>
+              <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
+                {[
+                  { t: "도메인 지식", d: "솔루션 구조 이해", bg: "#3A3A44", fg: "#FFFFFF" },
+                  { t: "ChatGPT", d: "기획안 구체화", bg: "#3D4A5C", fg: "#FFFFFF" },
+                  { t: "Figma Make", d: "화면·문서 구현", bg: "rgba(245,194,0,0.35)", fg: "#FFFFFF" },
+                  { t: "인터랙티브 PRD", d: "v1→v3 관리", bg: "#F5C200", fg: "#1E1E28" },
+                ].map((s, i) => (
+                  <div key={i} style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                    <div style={{ backgroundColor: s.bg, color: s.fg, borderRadius: 12, padding: "12px 18px", textAlign: "center" }}>
+                      <p style={{ fontSize: 13, fontWeight: 700, lineHeight: 1.4 }}>{s.t}</p>
+                      <p style={{ fontSize: 11, opacity: 0.8, lineHeight: 1.4 }}>{s.d}</p>
+                    </div>
+                    {i < 3 && <span style={{ color: "#F5C200", fontSize: 18, fontWeight: 700 }}>»</span>}
+                  </div>
+                ))}
+              </div>
+              <p style={{ fontSize: 13, color: "#AAAAAA", marginTop: 14, fontStyle: "italic" }}>
+                "기획 판단과 내용의 주도권은 항상 나에게 — <span style={{ color: "#F5C200", fontWeight: 700 }}>AI는 구체화와 구현의 도구</span>입니다."
+              </p>
+            </div>
+            <div className="shot-grid" style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 20, marginTop: 28 }}>
+              {[
+                { src: domainHub, badge: "허브 화면", caption: "구매·연결 목적별 CTA를 상단에 배치한 도메인 관리 허브 화면" },
+                { src: prdSite, badge: "배포된 인터랙티브 PRD", caption: "v1~v3·가격 정책을 탭 구조로 통합해 웹 문서로 배포" },
+              ].map((item, i) => (
+                <figure key={i} style={{ margin: 0 }}>
+                  <span style={{ display: "inline-block", fontSize: 11, fontWeight: 700, color: "#1E1E28", backgroundColor: "#F5C200", borderRadius: 20, padding: "4px 14px", marginBottom: 10 }}>{item.badge}</span>
+                  <img src={item.src} alt={item.badge} style={{ width: "100%", borderRadius: 10, border: "1px solid rgba(255,255,255,0.12)", display: "block" }} />
+                  <figcaption style={{ fontSize: 12, color: "#888888", lineHeight: 1.6, marginTop: 8 }}>{item.caption}</figcaption>
+                </figure>
               ))}
             </div>
             <a
@@ -311,9 +369,8 @@ export default function Portfolio() {
           <p style={{ fontSize: 12, letterSpacing: 3, color: "#F5C200", marginBottom: 12, textTransform: "uppercase", fontWeight: 600 }}>How I Work</p>
           <h2 style={{ fontSize: "clamp(28px, 5vw, 44px)", fontWeight: 800, marginBottom: 8, color: "#FFFFFF" }}>CS가 줄어야 좋은 제품이다</h2>
           <p style={{ fontSize: 15, color: "#888888", marginBottom: 56, lineHeight: 1.8 }}>
-            9년간 개발하면서 항상 기준은 하나였습니다. <span style={{ color: "#F5C200", fontWeight: 600 }}>"이 기능이 CS 문의를 줄이는가."</span><br />
-            복잡하고 부담되는 작업이라도 솔루션에 꼭 필요한 기능이라면 직접 마감일을 제시하고 출시까지 진행했습니다.<br />
-            디자이너 · 개발자 · 기획, 세 역할을 직접 경험하며 각 팀의 언어로 소통하고 조율해 왔습니다.
+            디자이너 · 개발자 · 기획, 세 역할을 직접 경험하며 각 팀의 언어로 소통하고 조율해 왔습니다.<br />
+            현재 이 포트폴리오도 <span style={{ color: "#F5C200", fontWeight: 600 }}>GA4로 방문·클릭 데이터를 직접 추적</span>하며 개선하고 있습니다.
           </p>
 
           {/* Flow */}
@@ -352,7 +409,7 @@ export default function Portfolio() {
           <p style={{ fontSize: 12, letterSpacing: 3, color: "#F5C200", marginBottom: 12, textTransform: "uppercase", fontWeight: 600 }}>Contact</p>
           <h2 style={{ fontSize: "clamp(28px, 5vw, 44px)", fontWeight: 800, marginBottom: 16, color: "#FFFFFF" }}>경청해 주셔서<br />감사합니다.</h2>
           <p style={{ fontSize: 15, color: "#888888", marginBottom: 48, lineHeight: 1.8 }}>
-            개발자의 시각으로 제품을 기획하는 PM —<br />
+            개발자의 시각으로 제품을 기획하는 PM을 향해 가고 있습니다.<br />
             9년간 CS를 줄이는 제품을 목표로 개발하고 기획해 왔습니다.<br />
             함께 더 좋은 제품을 만들어 갈 기회를 기다리고 있습니다.
           </p>
@@ -392,6 +449,7 @@ export default function Portfolio() {
           .desktop-nav { display: none !important; }
           .hamburger { display: block !important; }
           .about-grid { grid-template-columns: 1fr !important; }
+          .shot-grid { grid-template-columns: 1fr !important; }
         }
       `}</style>
     </div>
