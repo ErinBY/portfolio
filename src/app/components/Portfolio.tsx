@@ -85,7 +85,7 @@ export default function Portfolio() {
             <span style={{ color: "#F5C200" }}>개발자</span>에서<br />PM으로 성장 중
           </h1>
           <p style={{ fontSize: "clamp(15px, 2.5vw, 19px)", color: "#AAAAAA", lineHeight: 1.8, marginBottom: 48 }}>
-            9년간 <span style={{ color: "#F5C200", fontWeight: 600 }}>'CS 문의량 감소'</span>를 기준으로<br />개발하고 기획해 왔습니다.
+            9년간 문제를 <span style={{ color: "#F5C200", fontWeight: 600 }}>코드로 풀어온 개발자</span>,<br />이제 무엇을 만들지 정의하는 <span style={{ color: "#F5C200", fontWeight: 600 }}>PM으로.</span>
           </p>
           <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap" }}>
             <button onClick={() => scrollTo("projects")}
@@ -184,12 +184,15 @@ export default function Portfolio() {
             <p style={{ fontSize: 13, color: "#888888", marginBottom: 20, fontWeight: 600, letterSpacing: 1, textTransform: "uppercase" }}>기술 이해 (Technical)</p>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 16 }}>
               {[
-                { title: "JavaScript / PHP", desc: "프론트·백엔드 구조를 이해해 개발자의 요구사항을 정확한 단위로 조율" },
-                { title: "SQL (SQLD)", desc: "데이터를 직접 조회해 기능 우선순위와 개선 근거를 확인" },
-                { title: "웹 빌더 / 커머스 도메인", desc: "요금제, 도메인, 결제 정책 등 솔루션 구조 전반 이해" },
+                { title: "JavaScript / PHP", level: "상", desc: "프론트·백엔드 구조를 이해해 개발자의 요구사항을 정확한 단위로 조율" },
+                { title: "웹 빌더 / 커머스 도메인", level: "상", desc: "요금제, 도메인, 결제 정책 등 솔루션 구조 전반 이해" },
+                { title: "SQL (SQLD)", level: "중", desc: "데이터를 직접 조회해 기능 우선순위와 개선 근거를 확인" },
               ].map((item, i) => (
                 <div key={i} style={{ backgroundColor: "#1E1E28", borderRadius: 14, padding: "22px 24px", border: "1px solid rgba(255,255,255,0.07)" }}>
-                  <p style={{ fontSize: 14, fontWeight: 700, color: "#FFFFFF", marginBottom: 10 }}>{item.title}</p>
+                  <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 10 }}>
+                    <p style={{ fontSize: 14, fontWeight: 700, color: "#FFFFFF" }}>{item.title}</p>
+                    <span style={{ fontSize: 11, fontWeight: 700, color: item.level === "상" ? "#1E1E28" : "#F5C200", backgroundColor: item.level === "상" ? "#F5C200" : "rgba(245,194,0,0.15)", border: item.level === "상" ? "none" : "1px solid rgba(245,194,0,0.4)", borderRadius: 20, padding: "2px 10px", whiteSpace: "nowrap" }}>{item.level}</span>
+                  </div>
                   <p style={{ fontSize: 12, color: "#888888", lineHeight: 1.7 }}>{item.desc}</p>
                 </div>
               ))}
@@ -249,6 +252,22 @@ export default function Portfolio() {
                 <div key={i} style={{ display: "flex", gap: 8, alignItems: "flex-start", marginBottom: 8 }}>
                   <span style={{ color: "#F5C200", marginTop: 2 }}>✓</span>
                   <p style={{ fontSize: 14, color: "#FFFFFF", lineHeight: 1.6 }}>{text}</p>
+                </div>
+              ))}
+            </div>
+            <div style={{ marginTop: 20, padding: "20px 24px", backgroundColor: "#1E1E28", borderRadius: 12, border: "1px solid rgba(255,255,255,0.07)" }}>
+              <p style={{ fontSize: 13, fontWeight: 700, color: "#AAAAAA", marginBottom: 16 }}>퀵메뉴 관련 수동 처리 건수 (주간)</p>
+              {[
+                { label: "출시 전", value: 8, color: "#9A9AA5" },
+                { label: "출시 직후", value: 2, color: "#F5C200" },
+                { label: "출시 후", value: 0, color: "#F5C200" },
+              ].map((bar, i) => (
+                <div key={i} style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: i < 2 ? 10 : 0 }}>
+                  <span style={{ fontSize: 12, color: "#AAAAAA", width: 60, flexShrink: 0 }}>{bar.label}</span>
+                  <div style={{ flex: 1, height: 18, backgroundColor: "rgba(255,255,255,0.05)", borderRadius: 9, overflow: "hidden" }}>
+                    <div style={{ width: `${(bar.value / 8) * 100}%`, height: "100%", backgroundColor: bar.color, borderRadius: 9, transition: "width 0.6s" }} />
+                  </div>
+                  <span style={{ fontSize: 13, fontWeight: 700, color: bar.value === 0 ? "#F5C200" : "#DDDDDD", width: 34, textAlign: "right", flexShrink: 0 }}>{bar.value}건</span>
                 </div>
               ))}
             </div>
