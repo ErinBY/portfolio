@@ -286,7 +286,7 @@ export default function Portfolio() {
           </div>
 
           {/* Project 02 */}
-          <div style={{ backgroundColor: "#252530", borderRadius: 20, padding: "36px 40px", border: "1px solid rgba(255,255,255,0.07)" }}>
+          <div style={{ backgroundColor: "#252530", borderRadius: 20, padding: "36px 40px", marginBottom: 32, border: "1px solid rgba(255,255,255,0.07)" }}>
             <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 8 }}>
               <span style={{ fontSize: 11, fontWeight: 700, color: "#1E1E28", backgroundColor: "#F5C200", borderRadius: 4, padding: "3px 10px" }}># 02</span>
               <span style={{ fontSize: 11, color: "#64B5F6", backgroundColor: "rgba(100,181,246,0.15)", borderRadius: 4, padding: "3px 10px", fontWeight: 600 }}>2026.06 기획</span>
@@ -378,6 +378,139 @@ export default function Portfolio() {
             >
               📎 PRD 문서 전문 보기
             </a>
+          </div>
+
+          {/* Project 03 */}
+          <div style={{ backgroundColor: "#252530", borderRadius: 20, padding: "36px 40px", border: "1px solid rgba(255,255,255,0.07)" }}>
+            <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 8, flexWrap: "wrap" }}>
+              <span style={{ fontSize: 11, fontWeight: 700, color: "#1E1E28", backgroundColor: "#F5C200", borderRadius: 4, padding: "3px 10px" }}># 03</span>
+              <span style={{ fontSize: 11, color: "#F5C200", backgroundColor: "rgba(245,194,0,0.12)", border: "1px solid rgba(245,194,0,0.4)", borderRadius: 4, padding: "3px 10px", fontWeight: 600 }}>사이드 프로젝트 · 2인 협업</span>
+              <span style={{ fontSize: 11, color: "#AAAAAA", backgroundColor: "rgba(255,255,255,0.06)", border: "1px solid rgba(255,255,255,0.15)", borderRadius: 4, padding: "3px 10px", fontWeight: 600 }}>Spring Boot · React · Ant Design</span>
+            </div>
+            <h3 style={{ fontSize: "clamp(20px, 3vw, 28px)", fontWeight: 800, color: "#FFFFFF", marginBottom: 8 }}>부엉이 연구소 — 센터 예약·이용권 관리</h3>
+            <p style={{ fontSize: 14, color: "#F5C200", marginBottom: 28, fontWeight: 600 }}>센터 운영과 회원 예약·취소·대기를 한 곳에서 처리하는 서비스 (2026, 진행)</p>
+            <div style={{ display: "grid", gap: 16, marginBottom: 28 }}>
+              {[
+                { label: "역할", text: "서비스 기획 전체(PRD·기능명세·용어 표준화) + 프론트엔드 개발 일부 (2인 협업)" },
+                { label: "개요", text: "UX 원칙 수립, 용어 정의, 케이스별 플로우 설계, MVP 1차/2차 범위 분리" },
+                { label: "설계", text: "예약 전 취소 규정·결석 정책·사용 이용권을 한 화면에서 동의 후 확정하는 구조" },
+              ].map((item, i) => (
+                <div key={i} style={{ display: "flex", gap: 16, alignItems: "flex-start" }}>
+                  <span style={{ fontSize: 11, fontWeight: 700, color: "#F5C200", backgroundColor: "rgba(245,194,0,0.12)", borderRadius: 4, padding: "3px 10px", whiteSpace: "nowrap", marginTop: 2 }}>{item.label}</span>
+                  <p style={{ fontSize: 14, color: "#CCCCCC", lineHeight: 1.7 }}>{item.text}</p>
+                </div>
+              ))}
+            </div>
+            <div style={{ padding: "20px 24px", backgroundColor: "#1E1E28", borderRadius: 12, borderLeft: "3px solid #F5C200" }}>
+              <p style={{ fontSize: 13, fontWeight: 700, color: "#AAAAAA", marginBottom: 10 }}>핵심 기여</p>
+              {[
+                "요구사항 6개 → 기능 15개 → 상세 스펙 43개로 기능명세 구조화",
+                "대기 확정(자동/수동)·취소 가능 시간·이용권(횟수/기간/중지) 등 예약 정책 정의",
+                '용어 표준화로 화면·문서 간 표기 통일 (예: "이용권 잔여 횟수" → "잔여 횟수")',
+              ].map((text, i) => (
+                <div key={i} style={{ display: "flex", gap: 8, alignItems: "flex-start", marginBottom: 8 }}>
+                  <span style={{ color: "#F5C200", marginTop: 2 }}>✓</span>
+                  <p style={{ fontSize: 14, color: "#FFFFFF", lineHeight: 1.6 }}>{text}</p>
+                </div>
+              ))}
+            </div>
+            <div style={{ marginTop: 28 }}>
+              <p style={{ fontSize: 13, fontWeight: 700, color: "#AAAAAA", marginBottom: 14 }}>기획 문서 — 요구사항에서 스펙, 배포까지</p>
+              <div style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
+                {[
+                  { t: "요구사항 정의", d: "6개 항목 도출", bg: "#3A3A44", fg: "#FFFFFF" },
+                  { t: "기능명세 구조화", d: "기능 15개 · 스펙 43개", bg: "#3D4A5C", fg: "#FFFFFF" },
+                  { t: "Figma Make", d: "화면 설계 시안", bg: "rgba(245,194,0,0.35)", fg: "#FFFFFF" },
+                  { t: "인터랙티브 문서", d: "GitHub Pages 배포", bg: "#F5C200", fg: "#1E1E28" },
+                ].map((s, i) => (
+                  <div key={i} style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                    <div style={{ backgroundColor: s.bg, color: s.fg, borderRadius: 12, padding: "12px 18px", textAlign: "center" }}>
+                      <p style={{ fontSize: 13, fontWeight: 700, lineHeight: 1.4 }}>{s.t}</p>
+                      <p style={{ fontSize: 11, opacity: 0.8, lineHeight: 1.4 }}>{s.d}</p>
+                    </div>
+                    {i < 3 && <span style={{ color: "#F5C200", fontSize: 18, fontWeight: 700 }}>»</span>}
+                  </div>
+                ))}
+              </div>
+              <p style={{ fontSize: 13, color: "#AAAAAA", marginTop: 14, fontStyle: "italic" }}>
+                예약·대기·이용권 정책을 케이스별로 문서화해 <span style={{ color: "#F5C200", fontWeight: 700 }}>2인 협업의 기준</span>을 통일했습니다.
+              </p>
+            </div>
+            <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 20 }}>
+              <a
+                href="https://owl-booking.onrender.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => {
+                  if (typeof window !== 'undefined' && (window as any).gtag) {
+                    (window as any).gtag('event', 'click', {
+                      event_category: 'outbound',
+                      event_label: 'owl_live_demo',
+                      value: 1
+                    });
+                  }
+                }}
+                style={{
+                  display: "inline-flex", alignItems: "center", gap: 8,
+                  backgroundColor: "#F5C200", color: "#1E1E28",
+                  borderRadius: 40, padding: "10px 22px", fontSize: 13, fontWeight: 700, textDecoration: "none",
+                  transition: "opacity 0.2s"
+                }}
+                onMouseEnter={e => (e.currentTarget.style.opacity = "0.85")}
+                onMouseLeave={e => (e.currentTarget.style.opacity = "1")}
+              >
+                🚀 라이브 데모 보기
+              </a>
+              <a
+                href="https://erinby.github.io/owl-project/"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => {
+                  if (typeof window !== 'undefined' && (window as any).gtag) {
+                    (window as any).gtag('event', 'click', {
+                      event_category: 'outbound',
+                      event_label: 'owl_planning_doc',
+                      value: 1
+                    });
+                  }
+                }}
+                style={{
+                  display: "inline-flex", alignItems: "center", gap: 8,
+                  backgroundColor: "transparent", color: "#F5C200", border: "1.5px solid rgba(245,194,0,0.4)",
+                  borderRadius: 40, padding: "10px 22px", fontSize: 13, fontWeight: 700, textDecoration: "none",
+                  transition: "background-color 0.2s"
+                }}
+                onMouseEnter={e => (e.currentTarget.style.backgroundColor = "rgba(245,194,0,0.1)")}
+                onMouseLeave={e => (e.currentTarget.style.backgroundColor = "transparent")}
+              >
+                📎 기획 문서 전문 보기
+              </a>
+              <a
+                href="https://github.com/ErinBY/owl_booking"
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => {
+                  if (typeof window !== 'undefined' && (window as any).gtag) {
+                    (window as any).gtag('event', 'click', {
+                      event_category: 'outbound',
+                      event_label: 'owl_repo',
+                      value: 1
+                    });
+                  }
+                }}
+                style={{
+                  display: "inline-flex", alignItems: "center", gap: 8,
+                  backgroundColor: "transparent", color: "#F0F0F0", border: "1.5px solid rgba(255,255,255,0.25)",
+                  borderRadius: 40, padding: "10px 22px", fontSize: 13, fontWeight: 600, textDecoration: "none",
+                  transition: "border-color 0.2s"
+                }}
+              >
+                <Github size={14} /> 팀 저장소
+              </a>
+            </div>
+            <p style={{ fontSize: 12, color: "#888888", marginTop: 12, lineHeight: 1.6 }}>
+              ⏱ 데모는 무료 서버(Render)에서 운영 중이라 <span style={{ color: "#CCCCCC" }}>첫 접속 시 30초~1분 정도 로딩</span>될 수 있습니다.
+            </p>
           </div>
         </div>
       </section>
