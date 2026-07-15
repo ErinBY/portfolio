@@ -384,14 +384,14 @@ export default function Portfolio() {
           <div style={{ backgroundColor: "#252530", borderRadius: 20, padding: "36px 40px", border: "1px solid rgba(255,255,255,0.07)" }}>
             <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 8, flexWrap: "wrap" }}>
               <span style={{ fontSize: 11, fontWeight: 700, color: "#1E1E28", backgroundColor: "#F5C200", borderRadius: 4, padding: "3px 10px" }}># 03</span>
-              <span style={{ fontSize: 11, color: "#F5C200", backgroundColor: "rgba(245,194,0,0.12)", border: "1px solid rgba(245,194,0,0.4)", borderRadius: 4, padding: "3px 10px", fontWeight: 600 }}>사이드 프로젝트 · 2인 협업</span>
+              <span style={{ fontSize: 11, color: "#F5C200", backgroundColor: "rgba(245,194,0,0.12)", border: "1px solid rgba(245,194,0,0.4)", borderRadius: 4, padding: "3px 10px", fontWeight: 600 }}>사이드 프로젝트 · 3인 협업</span>
               <span style={{ fontSize: 11, color: "#AAAAAA", backgroundColor: "rgba(255,255,255,0.06)", border: "1px solid rgba(255,255,255,0.15)", borderRadius: 4, padding: "3px 10px", fontWeight: 600 }}>Spring Boot · React · Ant Design</span>
             </div>
             <h3 style={{ fontSize: "clamp(20px, 3vw, 28px)", fontWeight: 800, color: "#FFFFFF", marginBottom: 8 }}>부엉이 연구소 — 센터 예약·이용권 관리</h3>
             <p style={{ fontSize: 14, color: "#F5C200", marginBottom: 28, fontWeight: 600 }}>센터 운영과 회원 예약·취소·대기를 한 곳에서 처리하는 서비스 (2026, 진행)</p>
             <div style={{ display: "grid", gap: 16, marginBottom: 28 }}>
               {[
-                { label: "역할", text: "서비스 기획 전체(PRD·기능명세·용어 표준화) + 프론트엔드 개발 일부 (2인 협업)" },
+                { label: "역할", text: "서비스 기획 전체(PRD·기능명세·용어 표준화) + 프론트엔드 개발 일부 (3인 협업 · 개발 2인)" },
                 { label: "개요", text: "UX 원칙 수립, 용어 정의, 케이스별 플로우 설계, MVP 1차/2차 범위 분리" },
                 { label: "설계", text: "예약 전 취소 규정·결석 정책·사용 이용권을 한 화면에서 동의 후 확정하는 구조" },
               ].map((item, i) => (
@@ -433,7 +433,7 @@ export default function Portfolio() {
                 ))}
               </div>
               <p style={{ fontSize: 13, color: "#AAAAAA", marginTop: 14, fontStyle: "italic" }}>
-                예약·대기·이용권 정책을 케이스별로 문서화해 <span style={{ color: "#F5C200", fontWeight: 700 }}>2인 협업의 기준</span>을 통일했습니다.
+                예약·대기·이용권 정책을 케이스별로 문서화해 <span style={{ color: "#F5C200", fontWeight: 700 }}>3인 협업의 기준</span>을 통일했습니다.
               </p>
             </div>
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 20 }}>
