@@ -18,12 +18,13 @@
 - `src/app/components/ui/`: shadcn 기본 컴포넌트. 손대지 않는다.
 - `index.html`: 메타 태그(title, description), GA4 태그(`G-2XMFSQ8H6V`)
 
-### 작업 대상이 아닌 폴더·파일
+### 이 저장소에 두지 않는 것
 
-- `download_2/`: 예전 Figma Make 내보내기 백업. 수정하지 않는다.
-- `pr_01/`: 키오스크 주문 페이지 기획 연습 자료. 요청이 있을 때만 다룬다.
-- `app.py`, `plan.md`, `script.js`, `styles.css`: 한글→TXT 변환 기획·실험용. 포트폴리오 사이트와 무관.
-- `__pycache__/`: 커밋하지 않는다.
+- 이 저장소는 공개다. 사이트에 쓰는 파일만 둔다.
+- 작업 원본·연습 자료·백업은 비공개 저장소 `ErinBY/portfolio-works`(`C:\seyoung\work\portfolio-works`)에 둔다.
+  - 예전 `pr_01/`, `app.py` 등, `download_2/`는 2026-12-03에 그쪽으로 옮김.
+- 프로젝트 카드 문구는 `portfolio-works/projects/{프로젝트}/README.md`의 "문제 → 해결 → 성과"를 원본으로 맞춘다.
+- `README.md`의 프로젝트 표도 카드와 함께 고친다.
 
 ## 수정 규칙
 
