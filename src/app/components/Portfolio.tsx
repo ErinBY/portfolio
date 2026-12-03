@@ -392,7 +392,7 @@ export default function Portfolio() {
             <div style={{ display: "grid", gap: 16, marginBottom: 28 }}>
               {[
                 { label: "역할", text: "서비스 기획 전체(PRD·기능명세·용어 표준화) + 프론트엔드 개발 일부 (3인 협업 · 개발 2인)" },
-                { label: "개요", text: "UX 원칙 수립, 용어 정의, 케이스별 플로우 설계, MVP 1차/2차 범위 분리" },
+                { label: "개요", text: "피트니스·필라테스 센터 운영자와 회원용 웹 서비스. 운영자는 강사·수업·이용권·회원을 여러 곳에서 관리하고, 회원은 예약 때 취소 규정·잔여 이용권을 따로 확인해야 하는 문제 해결" },
                 { label: "설계", text: "예약 전 취소 규정·결석 정책·사용 이용권을 한 화면에서 동의 후 확정하는 구조" },
               ].map((item, i) => (
                 <div key={i} style={{ display: "flex", gap: 16, alignItems: "flex-start" }}>
@@ -572,7 +572,7 @@ export default function Portfolio() {
               onMouseLeave={e => (e.currentTarget.style.opacity = "1")}>
               <Mail size={16} /> se.young492@gmail.com
             </a>
-            <a href="https://github.com/ErinBY/owl_booking" target="_blank" rel="noopener noreferrer"
+            <a href="https://github.com/ErinBY" target="_blank" rel="noopener noreferrer"
               onClick={() => {
                 if (typeof window !== 'undefined' && (window as any).gtag) {
                   (window as any).gtag('event', 'click', {
