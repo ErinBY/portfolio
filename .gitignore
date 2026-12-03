@@ -1,0 +1,23 @@
+# 의존성
+node_modules/
+
+# 빌드 결과물 (GitHub Actions가 배포할 때 다시 만듦)
+dist/
+
+# npm 잠금 파일 (CI가 npm install로 설치하므로 지금은 커밋하지 않음)
+package-lock.json
+
+# Python 캐시
+__pycache__/
+*.pyc
+
+# OS·편집기
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# 로컬 설정·비밀 정보
+.env
+.env.*
+.claude/settings.local.json
