@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | 01 | 퀵메뉴 셀프서비스 기능 출시 | 회사 | 2025.09 라이브 | 사이트 안 설명 |
 | 02 | 도메인 관리 허브 신규 기획 | 회사 | 2026.06 기획 | [인터랙티브 PRD](https://erinby.github.io/domain-project/) |
-| 03 | 부엉이 연구소: 센터 예약·이용권 관리 | 사이드 · 3인 협업 | 진행 중 | [기획 문서](https://erinby.github.io/owl-project/) · [팀 저장소](https://github.com/ErinBY/owl_booking) |
+| 03 | 부엉이 연구소: 센터 예약·이용권 관리 | 사이드 · 3인 협업 | 진행 중 | [웹 기획서](https://owl-booking.pages.dev/plan/) · [프로토타입](https://owl-booking.pages.dev/) · [팀 저장소](https://github.com/ErinBY/owl_booking) |
 
 ## 만든 방법
 

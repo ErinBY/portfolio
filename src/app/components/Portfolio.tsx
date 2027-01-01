@@ -379,6 +379,8 @@ export default function Portfolio() {
                 "요구사항 6개 → 기능 15개 → 상세 스펙 43개로 기능명세 구조화",
                 "대기 확정(자동/수동)·취소 가능 시간·이용권(횟수/기간/중지) 등 예약 정책 정의",
                 '용어 표준화로 화면·문서 간 표기 통일 (예: "이용권 잔여 횟수" → "잔여 횟수")',
+                "Claude Code로 PRD 38개 항목을 실제 코드와 대조해 구현 현황표 작성 (구현 16 · 부분 17 · 미구현 5)",
+                "웹 기획서와 서버 없이 눌러 보는 프로토타입을 만들어 Cloudflare Pages에 배포",
               ].map((text, i) => (
                 <div key={i} style={{ display: "flex", gap: 8, alignItems: "flex-start", marginBottom: 8 }}>
                   <span style={{ color: "#9A9AA5", marginTop: 2 }}>✓</span>
@@ -393,7 +395,7 @@ export default function Portfolio() {
                   { t: "요구사항 정의", d: "6개 항목 도출", bg: "#3A3A44", fg: "#FFFFFF" },
                   { t: "기능명세 구조화", d: "기능 15개 · 스펙 43개", bg: "#3D4A5C", fg: "#FFFFFF" },
                   { t: "Figma Make", d: "화면 설계 시안", bg: "#4A4A58", fg: "#FFFFFF" },
-                  { t: "인터랙티브 문서", d: "GitHub Pages 배포", bg: "#E6E6EC", fg: "#1E1E28" },
+                  { t: "웹 기획서·프로토타입", d: "Claude Code · Cloudflare 배포", bg: "#E6E6EC", fg: "#1E1E28" },
                 ].map((s, i) => (
                   <div key={i} className="flow-step" style={{ display: "flex", alignItems: "center", gap: 8 }}>
                     <div className="flow-chip" style={{ backgroundColor: s.bg, color: s.fg, borderRadius: 12, padding: "12px 18px", textAlign: "center" }}>
@@ -410,14 +412,14 @@ export default function Portfolio() {
             </div>
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 20 }}>
               <a
-                href="https://owl-booking.onrender.com/"
+                href="https://owl-booking.pages.dev/"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => {
                   if (typeof window !== 'undefined' && (window as any).gtag) {
                     (window as any).gtag('event', 'click', {
                       event_category: 'outbound',
-                      event_label: 'owl_live_demo',
+                      event_label: 'owl_prototype',
                       value: 1
                     });
                   }
@@ -431,17 +433,17 @@ export default function Portfolio() {
                 onMouseEnter={e => (e.currentTarget.style.opacity = "0.85")}
                 onMouseLeave={e => (e.currentTarget.style.opacity = "1")}
               >
-                라이브 데모 보기
+                프로토타입 체험하기
               </a>
               <a
-                href="https://erinby.github.io/owl-project/"
+                href="https://owl-booking.pages.dev/plan/"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => {
                   if (typeof window !== 'undefined' && (window as any).gtag) {
                     (window as any).gtag('event', 'click', {
                       event_category: 'outbound',
-                      event_label: 'owl_planning_doc',
+                      event_label: 'owl_web_plan',
                       value: 1
                     });
                   }
@@ -481,7 +483,7 @@ export default function Portfolio() {
               </a>
             </div>
             <p style={{ fontSize: 12, color: "#9A9AA5", marginTop: 12, lineHeight: 1.6 }}>
-              데모는 무료 서버(Render)에서 운영 중이라 <span style={{ color: "#CCCCCC" }}>첫 접속 시 30초~1분 정도 로딩</span>될 수 있습니다.
+              프로토타입은 <span style={{ color: "#CCCCCC" }}>로그인 없이 샘플 데이터로</span> 회원 예약·대기·취소와 관리자 화면을 눌러 볼 수 있습니다.
             </p>
           </div>
         </div>
