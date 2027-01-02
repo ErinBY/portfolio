@@ -353,7 +353,7 @@ export default function Portfolio() {
           </div>
 
           {/* Project 03 */}
-          <div className="project-card" style={{ backgroundColor: "#252530", borderRadius: 20, padding: "36px 40px", border: "1px solid rgba(255,255,255,0.07)" }}>
+          <div className="project-card" style={{ backgroundColor: "#252530", borderRadius: 20, padding: "36px 40px", marginBottom: 32, border: "1px solid rgba(255,255,255,0.07)" }}>
             <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 8, flexWrap: "wrap" }}>
               <span style={{ fontSize: 12, fontWeight: 700, color: "#DDDDDD", backgroundColor: "rgba(255,255,255,0.1)", borderRadius: 4, padding: "3px 10px" }}>Project #03</span>
               <span style={{ fontSize: 12, color: "#AAAAAA", backgroundColor: "transparent", border: "1px solid rgba(255,255,255,0.15)", borderRadius: 4, padding: "3px 10px", fontWeight: 600 }}>사이드 프로젝트 · 3인 협업</span>
@@ -379,6 +379,8 @@ export default function Portfolio() {
                 "요구사항 6개 → 기능 15개 → 상세 스펙 43개로 기능명세 구조화",
                 "대기 확정(자동/수동)·취소 가능 시간·이용권(횟수/기간/중지) 등 예약 정책 정의",
                 '용어 표준화로 화면·문서 간 표기 통일 (예: "이용권 잔여 횟수" → "잔여 횟수")',
+                "Claude Code로 PRD 38개 항목을 실제 코드와 대조해 구현 현황표 작성 (구현 16 · 부분 17 · 미구현 5)",
+                "웹 기획서와 서버 없이 눌러 보는 프로토타입을 만들어 Cloudflare Pages에 배포",
               ].map((text, i) => (
                 <div key={i} style={{ display: "flex", gap: 8, alignItems: "flex-start", marginBottom: 8 }}>
                   <span style={{ color: "#9A9AA5", marginTop: 2 }}>✓</span>
@@ -393,7 +395,7 @@ export default function Portfolio() {
                   { t: "요구사항 정의", d: "6개 항목 도출", bg: "#3A3A44", fg: "#FFFFFF" },
                   { t: "기능명세 구조화", d: "기능 15개 · 스펙 43개", bg: "#3D4A5C", fg: "#FFFFFF" },
                   { t: "Figma Make", d: "화면 설계 시안", bg: "#4A4A58", fg: "#FFFFFF" },
-                  { t: "인터랙티브 문서", d: "GitHub Pages 배포", bg: "#E6E6EC", fg: "#1E1E28" },
+                  { t: "웹 기획서·프로토타입", d: "Claude Code · Cloudflare 배포", bg: "#E6E6EC", fg: "#1E1E28" },
                 ].map((s, i) => (
                   <div key={i} className="flow-step" style={{ display: "flex", alignItems: "center", gap: 8 }}>
                     <div className="flow-chip" style={{ backgroundColor: s.bg, color: s.fg, borderRadius: 12, padding: "12px 18px", textAlign: "center" }}>
@@ -410,14 +412,14 @@ export default function Portfolio() {
             </div>
             <div style={{ display: "flex", gap: 12, flexWrap: "wrap", marginTop: 20 }}>
               <a
-                href="https://owl-booking.onrender.com/"
+                href="https://owl-booking.pages.dev/"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => {
                   if (typeof window !== 'undefined' && (window as any).gtag) {
                     (window as any).gtag('event', 'click', {
                       event_category: 'outbound',
-                      event_label: 'owl_live_demo',
+                      event_label: 'owl_prototype',
                       value: 1
                     });
                   }
@@ -431,17 +433,17 @@ export default function Portfolio() {
                 onMouseEnter={e => (e.currentTarget.style.opacity = "0.85")}
                 onMouseLeave={e => (e.currentTarget.style.opacity = "1")}
               >
-                라이브 데모 보기
+                프로토타입 체험하기
               </a>
               <a
-                href="https://erinby.github.io/owl-project/"
+                href="https://owl-booking.pages.dev/plan/"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => {
                   if (typeof window !== 'undefined' && (window as any).gtag) {
                     (window as any).gtag('event', 'click', {
                       event_category: 'outbound',
-                      event_label: 'owl_planning_doc',
+                      event_label: 'owl_web_plan',
                       value: 1
                     });
                   }
@@ -481,7 +483,65 @@ export default function Portfolio() {
               </a>
             </div>
             <p style={{ fontSize: 12, color: "#9A9AA5", marginTop: 12, lineHeight: 1.6 }}>
-              데모는 무료 서버(Render)에서 운영 중이라 <span style={{ color: "#CCCCCC" }}>첫 접속 시 30초~1분 정도 로딩</span>될 수 있습니다.
+              프로토타입은 <span style={{ color: "#CCCCCC" }}>로그인 없이 샘플 데이터로</span> 회원 예약·대기·취소와 관리자 화면을 눌러 볼 수 있습니다.
+            </p>
+          </div>
+
+          {/* Project 04 */}
+          <div className="project-card" style={{ backgroundColor: "#252530", borderRadius: 20, padding: "36px 40px", border: "1px solid rgba(255,255,255,0.07)" }}>
+            <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 8, flexWrap: "wrap" }}>
+              <span style={{ fontSize: 12, fontWeight: 700, color: "#DDDDDD", backgroundColor: "rgba(255,255,255,0.1)", borderRadius: 4, padding: "3px 10px" }}>Project #04</span>
+              <span style={{ fontSize: 12, color: "#64B5F6", backgroundColor: "rgba(100,181,246,0.15)", borderRadius: 4, padding: "3px 10px", fontWeight: 600 }}>2026.11 기획</span>
+            </div>
+            <h3 style={{ fontSize: "clamp(20px, 3vw, 28px)", fontWeight: 800, color: "#FFFFFF", marginBottom: 8 }}>사이트 소유권 양도·도메인 이전 셀프서비스 기획</h3>
+            <p style={{ fontSize: 15, color: "#CCCCCC", marginBottom: 28, fontWeight: 500 }}>고객센터 문의로만 처리하던 양도·이전을 화면에서 직접 신청하게 설계</p>
+            <div style={{ display: "grid", gap: 16, marginBottom: 28 }}>
+              {[
+                { label: "문제", text: "사이트 양도·도메인 이전이 모두 고객센터 문의로 처리되고, 사이트를 넘겨도 도메인 명의는 그대로라 같은 문의가 다시 들어옴" },
+                { label: "역할", text: "리서치, 정책 정의, 기능별 흐름·화면 설계, 고객 가이드·안내 문구, 운영자 처리 기준까지 기획 전 과정" },
+                { label: "설계", text: "자동으로 끝낼 수 있는 일은 고객이 화면에서 셀프로, 사람 확인이 필요한 일만 운영자가 처리하도록 흐름 분리" },
+              ].map((item, i) => (
+                <div key={i} style={{ display: "flex", gap: 16, alignItems: "flex-start" }}>
+                  <span style={{ fontSize: 12, fontWeight: 700, color: "#AAAAAA", backgroundColor: "rgba(255,255,255,0.06)", borderRadius: 4, padding: "3px 10px", whiteSpace: "nowrap", marginTop: 2 }}>{item.label}</span>
+                  <p style={{ fontSize: 14, color: "#CCCCCC", lineHeight: 1.7 }}>{item.text}</p>
+                </div>
+              ))}
+            </div>
+            <div style={{ paddingTop: 24, borderTop: "1px solid rgba(255,255,255,0.1)" }}>
+              <p style={{ fontSize: 13, fontWeight: 700, color: "#AAAAAA", marginBottom: 10 }}>내가 정한 것</p>
+              {[
+                "사이트는 관리자에게만 양도 — 잘못 넘기거나 계정 탈취에 악용되는 일을 막기 위해 확인 단계를 줄이지 않음",
+                "사이트 양도와 도메인 명의 변경을 분리 — 넘어가는 것 / 따로 처리할 것을 양도 첫 화면에서 나눠 보여 줌",
+                '"이전"이 연결·기관이전·데이터 이전으로 섞여 쓰이는 문제를 발견해 버튼 이름을 "도메인 가져오기"로 정리',
+                "기관이전 결제를 수수료로 오해하지 않도록 결제 금액 표에는 연장 비용만 표시",
+              ].map((text, i) => (
+                <div key={i} style={{ display: "flex", gap: 8, alignItems: "flex-start", marginBottom: 8 }}>
+                  <span style={{ color: "#9A9AA5", marginTop: 2 }}>✓</span>
+                  <p style={{ fontSize: 14, color: "#FFFFFF", lineHeight: 1.6 }}>{text}</p>
+                </div>
+              ))}
+            </div>
+            <div style={{ marginTop: 28 }}>
+              <p style={{ fontSize: 13, fontWeight: 700, color: "#AAAAAA", marginBottom: 14 }}>AI와 일한 방식</p>
+              <div className="flow" style={{ display: "flex", alignItems: "center", gap: 8, flexWrap: "wrap" }}>
+                {[
+                  { t: "리서치 정리", d: "경쟁사·정책 조사를 AI로 요약", bg: "#3A3A44", fg: "#FFFFFF" },
+                  { t: "정책·흐름 결정", d: "직접 검토하고 결정", bg: "#3D4A5C", fg: "#FFFFFF" },
+                  { t: "기획서·프로토타입", d: "Claude로 웹 문서·클릭형 화면 제작", bg: "#4A4A58", fg: "#FFFFFF" },
+                  { t: "팀 공유", d: "가이드·운영 기준까지 한 곳에", bg: "#E6E6EC", fg: "#1E1E28" },
+                ].map((s, i) => (
+                  <div key={i} className="flow-step" style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                    <div className="flow-chip" style={{ backgroundColor: s.bg, color: s.fg, borderRadius: 12, padding: "12px 18px", textAlign: "center" }}>
+                      <p style={{ fontSize: 13, fontWeight: 700, lineHeight: 1.4 }}>{s.t}</p>
+                      <p style={{ fontSize: 12, opacity: 0.8, lineHeight: 1.4 }}>{s.d}</p>
+                    </div>
+                    {i < 3 && <span className="flow-arrow" aria-hidden="true" style={{ color: "#6E6E7A", fontSize: 18, fontWeight: 700 }}>»</span>}
+                  </div>
+                ))}
+              </div>
+            </div>
+            <p style={{ fontSize: 12, color: "#9A9AA5", marginTop: 20, lineHeight: 1.6 }}>
+              회사 내부 자료라 기획서 원본은 공개하지 않습니다. AI로 기획서·프로토타입을 만든 결과물은 <span style={{ color: "#CCCCCC" }}>Project #03</span>에서 직접 볼 수 있습니다.
             </p>
           </div>
         </div>
